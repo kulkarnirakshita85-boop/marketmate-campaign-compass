@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Marketing suggestions are generated client-side from templates in src/lib/marketing.ts (frontend prototype; no backend yet).
+- Business profile lives in React context persisted to localStorage (src/lib/profile.tsx) until a backend is added.
